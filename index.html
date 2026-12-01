@@ -1,22 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Beth Faria — Dharma Teacher | Vipassana &amp; Theravada</title>
- <!-- SEO -->
-<meta name="description" content="Beth Faria teaches meditation and dharma in the Theravada tradition. Retreats in Sydney, online sessions for Brazil. English and Portuguese.">
- <meta name="keywords" content="Beth Faria, dharma teacher, vipassana, Theravada, meditation Sydney, meditação, retiro online Brasil" />
-<meta property="og:title" content="Beth Faria — Dharma Teacher">
-<meta property="og:description" content="Meditation teachings rooted in the Theravada tradition — offered with warmth, clarity, and an open heart.">
+<title>Beth Faria — Professora de Dharma | Vipassana e Theravada</title>
+<meta name="description" content="Beth Faria ensina meditação e dharma na tradição Theravada. Retiros em Sydney e sessões online para o Brasil. Em português e inglês.">
+<meta property="og:title" content="Beth Faria — Professora de Dharma">
+<meta property="og:description" content="Ensinamentos de meditação na tradição Theravada — oferecidos com calor, clareza e coração aberto.">
 <meta property="og:type" content="website">
-
-
-<meta name="description" content="Beth Faria teaches meditation and dharma in the Theravada tradition. Retreats in Sydney, online sessions for Brazil. English and Portuguese.">
-<meta property="og:title" content="Beth Faria — Dharma Teacher">
-<meta property="og:description" content="Meditation teachings rooted in the Theravada tradition — offered with warmth, clarity, and an open heart.">
-<meta property="og:type" content="website">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Nunito+Sans:ital,wght@0,400;0,600;1,400&display=swap">
 <style>
 :root{
   --bg:#F6F6F3; --bg2:#EFE6DF; --hero:#0B1D1F; --hero-ink:#EAEAE6;
@@ -30,41 +22,46 @@
 :root[data-theme="dark"]{
   --bg:#1D1B19; --bg2:#262321; --text:#CDB8AD; --heading:#D49A85; --label:#CDB8AD; --nav:#B8B3A6;
   --accent:#D49A85; --accent-ink:#1D1B19; --rule:#6E534B; --field:#1D1B19; --field-line:#4A403A;}
+/* LANGUAGE: only the active language is shown */
+html[lang="pt-BR"] [lang="en"],html[lang="en"] [lang="pt-BR"]{display:none!important}
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
-body{margin:0;background:var(--bg);color:var(--text);font:400 1.05rem/1.75 Montserrat,system-ui,sans-serif}
-h1,h2,h3,.btn,label{font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.03em}
-h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.05;margin:0;max-width:20ch;color:var(--hero-ink)}
-h2{font-size:clamp(2rem,4.5vw,2.8rem);line-height:1.1;margin:0 0 1.5rem;color:var(--heading)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.08rem/1.75 "Nunito Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:0}
+h1{font-size:clamp(3rem,7.5vw,5.2rem);line-height:1.08;margin:0;max-width:20ch;color:var(--hero-ink)}
+h2{font-size:clamp(2.3rem,5vw,3.2rem);line-height:1.1;margin:0 0 1.5rem;color:var(--heading)}
 h2::after{content:"";display:block;width:128px;height:4px;background:var(--rule);margin-top:.7rem}
 .center{text-align:center}.center h2::after{margin-left:auto;margin-right:auto}
-.h-pt{color:var(--text);opacity:.75}
-.h-pt::before{content:" / "}
-h1 .h-pt{display:block;color:var(--hero-ink);opacity:.65;font-size:.5em;margin-top:.8rem}
-h1 .h-pt::before{content:none}
-p{margin:0 0 1.1rem}
+h1 h1 p{margin:0 0 1.1rem}
 a{color:inherit}
 section{padding:5rem 1.5rem}
 .wrap{max-width:1040px;margin:0 auto}
-.btn{display:inline-block;padding:.65rem 1.6rem;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-size:1.25rem;border:0;border-radius:3px;cursor:pointer;line-height:1.4}
+.teach-intro{max-width:760px}
+.teach-sub{font-size:clamp(1.8rem,3.4vw,2.2rem);line-height:1.15;color:var(--heading);margin:3.2rem 0 1.2rem}
+.btn{display:inline-block;padding:.85rem 1.8rem;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-family:"Nunito Sans",system-ui,sans-serif;font-size:.82rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border:0;border-radius:3px;cursor:pointer;line-height:1.4}
 .btn:hover{opacity:.88}
 
 /* TOP NAVIGATION */
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:101}
 .site-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:100;background:var(--bg);border-bottom:1px solid var(--rule);
   display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.5rem}
-.nav-logo{font-family:"Bebas Neue",Impact,sans-serif;font-size:1.7rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--heading);line-height:1}
+.nav-logo{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:2rem;letter-spacing:.01em;text-decoration:none;color:var(--heading);line-height:1}
 .nav-links{display:flex;gap:2rem}
-.nav-links a{font-family:"Bebas Neue",Impact,sans-serif;font-size:1.2rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--nav);transition:color .2s}
+.nav-links a{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:1.3rem;letter-spacing:.02em;text-decoration:none;color:var(--nav);transition:color .2s}
 .nav-links a:hover{color:var(--heading)}
+.lang-switch{display:flex;align-items:center;gap:.5rem;color:var(--nav)}
+.lang-switch svg{width:18px;height:18px;flex:none}
+.lang-switch .seg{display:flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden}
+.lang-switch button{font:600 .72rem "Nunito Sans",sans-serif;letter-spacing:.08em;padding:.4rem .8rem;background:transparent;color:var(--nav);border:0;cursor:pointer}
+.lang-switch button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
 
-#home{background:linear-gradient(rgba(11,29,31,.6),rgba(11,29,31,.6)),url('images/david-clode-bush-unsplash.jpg') center/cover no-repeat; ...}
+#home{background:var(--hero);min-height:70vh;display:flex;align-items:center;text-align:center}
 #home .wrap{display:flex;flex-direction:column;align-items:center;gap:2rem}
 
 .split{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
-.img{display:block;width:100%;aspect-ratio:4/5;object-fit:contain;object-position:center;margin:0 auto;border-radius:3px}
+.img{aspect-ratio:4/5;border-radius:3px;background:linear-gradient(135deg,var(--rule),var(--bg2));display:flex;align-items:center;justify-content:center;font-size:.9rem;opacity:.9}
 
-.section-label{font-family:Montserrat,sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--label);margin-bottom:.8rem}
+.section-label{font-family:"Nunito Sans",sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--label);margin-bottom:.8rem}
 .fade-in{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
 .fade-in.visible{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.fade-in{opacity:1;transform:none;transition:none}}
@@ -72,7 +69,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* AUDIO: two cards side by side */
 .audio-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .audio-card{background:var(--bg2);border:1px solid var(--rule);padding:1.4rem}
-.audio-card h3{font-size:1.4rem;color:var(--heading);margin:0 0 .3rem;line-height:1.3}
+.audio-card h3{font-size:1.65rem;font-weight:600;color:var(--heading);margin:0 0 .3rem;line-height:1.3}
 .audio-card .meta{font-size:.75rem;letter-spacing:.04em;margin:0 0 1rem}
 .audio-card iframe{display:block;width:100%;border:0}
 .credit{font-size:.7rem;margin:.5rem 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -80,42 +77,43 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .audio-note{margin-top:1.5rem;font-size:.85rem;font-style:italic}
 .audio-note a{color:var(--heading)}
 
- /* EVENTS */
+/* EVENTS */
 #events{border-top:1px solid var(--rule)}
 .events-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
 .event{background:var(--bg2);border:1px solid var(--rule);padding:1.6rem;display:flex;flex-direction:column;gap:1rem}
 .event[hidden]{display:none}
 .event-type{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--label)}
-.event h3{font-size:1.7rem;line-height:1.15;color:var(--heading);margin:0}
+.event h3{font-size:2rem;line-height:1.15;color:var(--heading);margin:0}
 .event-meta{margin:0;display:grid;gap:.8rem}
 .event-meta dt{font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--label)}
 .event-meta dd{margin:0}
 .event .btn{margin-top:auto;align-self:flex-start}
 .events-empty{font-style:italic}
+.form-ok,.form-err{margin:1rem 0 0;font-style:italic}
+.form-err{color:#C00}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .events-empty a{color:var(--heading)}
-
 
 /* SUPPORT / DANA: text left, amount buttons and pay buttons right */
 #support{background:var(--bg2)}
 .dana-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
-.dana-left .pt{font-style:italic;font-size:.85rem;opacity:.85}
 .dana-right{display:flex;flex-direction:column;gap:.8rem}
-.dana-amounts{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.5rem}
-.dana-amt{padding:.55rem 1.3rem;border:1px solid var(--rule);background:transparent;color:var(--text);font:inherit;font-size:.85rem;cursor:pointer;transition:all .2s}
-.dana-amt:hover,.dana-amt.active{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.btn-stripe{display:block;text-align:center;width:100%}
-.btn-paypal{display:block;width:100%;padding:.8rem 1.6rem;background:transparent;border:1px solid var(--rule);color:var(--text);font:inherit;font-size:.85rem;cursor:pointer;transition:all .2s}
-.btn-paypal:hover{border-color:var(--accent);color:var(--heading)}
+.dana-left .dana-note{text-align:left}
+.dana-left .btn-pay{display:inline-block;width:auto;margin:.6rem 0 .8rem}
+.quote{margin:0;padding:2.2rem 2rem;background:var(--bg);border-left:4px solid var(--rule)}
+.q-text{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(2rem,3.8vw,2.7rem);line-height:1.2;color:var(--heading);margin:0 0 1rem}
+.q-src{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--label);margin:0}
+.btn-pay{display:block;text-align:center;width:100%}
 .dana-note{font-size:.72rem;text-align:center;margin:0;opacity:.8}
 
 footer{background:var(--bg2);padding:4.5rem 1.5rem 2.5rem;border-top:1px solid var(--rule)}
-footer h3{font-size:1.7rem;color:var(--heading);margin:0 0 .5rem}
+footer h3{font-size:2rem;color:var(--heading);margin:0 0 .5rem}
 footer h3::after{content:"";display:block;width:64px;height:4px;background:var(--rule);margin-top:.5rem}
 .note{font-style:italic;font-size:.9rem;margin:1rem 0 1.5rem}
 .fields{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-bottom:1.5rem}
-label{display:block;font-family:Montserrat,sans-serif;font-weight:600;font-size:.72rem;letter-spacing:.04em;color:var(--label);margin-bottom:.4rem}
-label span{color:#C00}
-label small{font-family:Montserrat,sans-serif;font-weight:400;font-size:.72rem;letter-spacing:0;text-transform:none;color:var(--text);opacity:.8}
+label{display:block;font-family:"Nunito Sans",sans-serif;font-weight:600;font-size:.72rem;letter-spacing:.04em;color:var(--label);margin-bottom:.4rem}
+label .req{color:#C00}
+label small{font-family:"Nunito Sans",sans-serif;font-weight:400;font-size:.72rem;letter-spacing:0;text-transform:none;color:var(--text);opacity:.8}
 .fields.two{grid-template-columns:repeat(2,1fr)}
 textarea{min-height:150px;resize:vertical;line-height:1.6}
 .connect{margin-top:4rem}
@@ -124,7 +122,7 @@ select{appearance:none;-webkit-appearance:none;cursor:pointer;padding-right:2.5r
   background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px,6px 6px;background-repeat:no-repeat}
 input,select,textarea{width:100%;padding:.85rem 1rem;border:1px solid var(--field-line);border-radius:3px;background:var(--field);color:var(--text);font:inherit;font-size:.95rem}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:3.5rem;padding-top:2.5rem;border-top:1px solid var(--rule)}
-.cols h4{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:1.3rem;letter-spacing:.05em;text-transform:uppercase;color:var(--nav);margin:0 0 .8rem}
+.cols h4{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:1.5rem;letter-spacing:.01em;color:var(--nav);margin:0 0 .8rem}
 footer ul{list-style:none;margin:0;padding:0}
 footer li{margin-bottom:.4rem}
 footer li a{color:var(--text);text-decoration:none}
@@ -147,19 +145,33 @@ footer li a:hover{color:var(--heading)}
 <header class="site-nav">
   <a class="nav-logo" href="#home">Beth Faria</a>
   <nav class="nav-links" aria-label="Main">
-    <a href="#about">About</a>
-    <a href="#audio">Teachings</a>
-   <a href="#events">Events</a>
-   <a href="#support">Donate</a>
-    <a href="#contact">Contact</a>
+    <a href="#about"><span lang="en">About</span><span lang="pt-BR">Sobre</span></a>
+    <a href="#audio"><span lang="en">Teachings</span><span lang="pt-BR">Ensinamentos</span></a>
+    <a href="#events"><span lang="en">Events</span><span lang="pt-BR">Eventos</span></a>
+    <a href="#support"><span lang="en">Donate</span><span lang="pt-BR">Doação</span></a>
+    <a href="#contact"><span lang="en">Contact</span><span lang="pt-BR">Contato</span></a>
+    <!-- LANGUAGE SWITCH -->
+    <div class="lang-switch" role="group" aria-label="Idioma / Language">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>
+      <div class="seg">
+        <button type="button" data-lang="pt-BR" aria-pressed="true" title="Português (Brasil)" aria-label="Português (Brasil)">PT</button>
+        <button type="button" data-lang="en" aria-pressed="false" title="English" aria-label="English">EN</button>
+      </div>
+    </div>
   </nav>
 </header>
+
+<!--
+  TRANSLATIONS: every visible text is written twice, side by side:
+    <span lang="en">English text</span><span lang="pt-BR">Texto em português</span>
+  The language switch shows only one of them. When you edit or add text, edit/add BOTH.
+-->
 
 <!-- 1. HERO -->
 <section id="home">
   <div class="wrap">
-    <h1>Meditation and dharma for all beings <span class="h-pt">Meditação e dharma para todos os seres</span></h1>
-    <a class="btn" href="#audio">Listen to a teaching &darr;</a>
+    <h1><span lang="en">Meditation and dharma for all beings</span><span lang="pt-BR">Meditação e dharma para todos os seres</span></h1>
+    <a class="btn" href="#listen"><span lang="en">Listen to a teaching &darr;</span><span lang="pt-BR">Ouça um ensinamento &darr;</span></a>
   </div>
 </section>
 
@@ -167,51 +179,56 @@ footer li a:hover{color:var(--heading)}
 <section id="about">
   <div class="wrap split">
     <div>
-      <div class="section-label">About Beth <span class="h-pt">Sobre a Beth</span></div>
-      <h2>Practitioner, teacher, traveller of the path <span class="h-pt">Praticante, professora, viajante do caminho</span></h2>
-      <p>Elizabeth Faria has offered Insight Dialogue and silent meditation retreats in Brazil, USA, China, Europe, and Australia since 2013. She has studied with Gregory Kramer and the Insight Dialogue Teaching Community since 2008. She regularly teaches Insight dialogue <a href="https://insightdialogue.org/teachers/9006/elizabeth-faria/" target="_blank" rel="noopener" >in persona and online.</a> She is a guest teacher at <a href="https://www.buddhistinquiry.org/person/elizabeth-faria/" target="_blank" rel="noopener">Barre Centre of Buddhist studies.</a></p></p>
-      <p>She began practicing vipassana on long retreats in 1996, taking a two-year break from work to dedicate time to meditation practice in India, the US, Australia, and Thailand. 
-      <p>Elizabeth is a graduate of the Australian Association of Buddhist Counsellors and Psychotherapists Professional Training Course in Buddhism and Psychotherapy.</p>
-      <p>She has worked as a psychotherapist and psychologist for more than 30 years and has long been interested in the integration of the Buddhadharma with neuroscience and psychotherapy. Elizabeth lives in New South Wales, Australia.</p>
-      <p><em>Beth também ensina em português — para praticantes no Brasil e em Portugal.</em></p>
+      <div class="section-label"><span lang="en">About Beth</span><span lang="pt-BR">Sobre a Beth</span></div>
+      <h2><span lang="en">Practitioner, teacher, traveller of the path</span><span lang="pt-BR">Praticante, professora, viajante do caminho</span></h2>
+      <p><span lang="en">Elizabeth Faria has studied the Dhamma with a number of monks and lay teachers, including Ajahn Dtun, Sayadaw Vivekananda, Gil Fronsdal and Gregory Kramer, among others, and has offered Insight Dialogue and silent meditation retreats in Brazil, the US, China, Europe and Australia since 2013. She regularly teaches Insight Dialogue, <a href="https://insightdialogue.org/teachers/9006/elizabeth-faria/" target="_blank" rel="noopener">both in person and online</a>, and is a guest instructor at the <a href="https://www.buddhistinquiry.org/person/elizabeth-faria/" target="_blank" rel="noopener">Barre Center for Buddhist Studies</a>.</span><span lang="pt-BR">Elizabeth Faria estudou os ensinamentos do Dhamma com vários monges e professores leigos como o Ajahn Dtun, Sayadaw Vivekananda, Gil Fronsdal e Gregory Kramer, entre outros, e oferece retiros de Insight Dialogue e de meditação em silêncio no Brasil, nos EUA, na China, na Europa e na Austrália desde 2013. Ministra regularmente o Insight Dialogue, <a href="https://insightdialogue.org/teachers/9006/elizabeth-faria/" target="_blank" rel="noopener">tanto presencialmente quanto online</a>, e atua como instrutora convidada no <a href="https://www.buddhistinquiry.org/person/elizabeth-faria/" target="_blank" rel="noopener">Barre Center for Buddhist Studies</a>.</span></p>
+      <p><span lang="en">She began practicing vipassana on long retreats in 1996, taking a two-year break from her professional life to dedicate herself to meditation in India, the US, Australia and Thailand.</span><span lang="pt-BR">Começou a praticar vipassana em retiros de longa duração em 1996, chegando a fazer uma pausa de dois anos em sua vida profissional para se dedicar à meditação na Índia, nos EUA, na Austrália e na Tailândia.</span></p>
+      <p><span lang="en">Elizabeth completed the professional training course in Buddhism and Psychotherapy offered by the Australian Association of Buddhist Counsellors and Psychotherapists.</span><span lang="pt-BR">Elizabeth concluiu o curso de formação profissional em Budismo e Psicoterapia oferecido pela Australian Association of Buddhist Counsellors and Psychotherapists.</span></p>
+      <p><span lang="en">She has worked as a psychotherapist and psychologist for more than 35 years and has long been dedicated to integrating the Buddhadharma with neuroscience and psychotherapy. Elizabeth lives in New South Wales, Australia.</span><span lang="pt-BR">Atua como psicoterapeuta e psicóloga há mais de 35 anos e, há muito tempo, dedica-se à integração do Buddhadharma com a neurociência e a psicoterapia. Elizabeth vive em Nova Gales do Sul, na Austrália.</span></p>
     </div>
-    <img class="img" src="images/beth1.jpeg" alt="Beth Faria">
+    <div class="img" role="img" aria-label="Portrait placeholder"><span lang="en">Portrait photo</span><span lang="pt-BR">Foto de retrato</span></div>
   </div>
 </section>
 
 <!-- 3. AUDIO (replace each SoundCloud iframe with your own: SoundCloud > track > Share > Embed > copy code) -->
-<section id="audio" class="fade-in" aria-label="Audio">
+<section id="audio" class="fade-in" aria-label="Teachings">
   <div class="wrap">
-    <div class="section-label">Teachings <span class="h-pt">Ensinamentos</span></div>
-    <h2>Listen to a dharma talk <span class="h-pt">Ouça uma palestra de dharma</span></h2>
+    <div class="section-label"><span lang="en">Teachings</span><span lang="pt-BR">Ensinamentos</span></div>
+    <h2><span lang="en">What is the path of the Dhamma?</span><span lang="pt-BR">O que é o caminho do dhamma?</span></h2>
+    <div class="teach-intro">
+    <p><span lang="en">The path of the Dhamma teaches that suffering does not arise simply from what happens to us, but from the mind&rsquo;s habits of craving, rejecting and clinging. It suggests that behind our habitual way of experiencing life &mdash; as a separate &ldquo;self&rdquo; trying to obtain, protect, avoid or control &mdash; there is the possibility of a freer relationship with experience itself.</span><span lang="pt-BR">O caminho do Dhamma explica que o sofrimento não surge simplesmente do que nos acontece, mas dos hábitos da mente de desejar, rejeitar e se apegar. Ele sugere que, por trás da nossa forma habitual de vivenciar a vida &mdash; como um &ldquo;eu&rdquo; separado que tenta obter, proteger, evitar ou controlar &mdash;, existe a possibilidade de uma relação mais livre com a própria experiência.</span></p>
+    <p><span lang="en">In seeking this understanding, we do not flee the world or deny our individuality. On the contrary, we learn to welcome each moment with mindfulness, wisdom and compassion, so that the peace and happiness we all long for can be found, more and more, in the way we relate to life, and not in what life gives us or takes away.</span><span lang="pt-BR">Ao buscar essa compreensão, não fugimos do mundo nem negamos a nossa individualidade. Pelo contrário, aprendemos a acolher cada momento com atenção plena, sabedoria e compaixão, de modo que a paz e a felicidade que todos almejam possam ser encontradas, cada vez mais, na maneira como nos relacionamos com a vida, e não naquilo que a vida nos oferece ou nos retira.</span></p>
+    </div>
+
+    <h3 class="teach-sub" id="listen"><span lang="en">Listen to a dhamma talk</span><span lang="pt-BR">Ouça uma palestra de dhamma</span></h3>
 
     <div class="audio-grid">
       <!-- CARD 1 -->
       <div class="audio-card">
         <h3>Metta Bhavana</h3>
-        <p class="meta">Beth Faria &middot; Meditação guiada &middot; 37 min</p>
+        <p class="meta"><span lang="en">Beth Faria &middot; Guided meditation &middot; 37 min</span><span lang="pt-BR">Beth Faria &middot; Meditação guiada &middot; 37 min</span></p>
         <iframe title="Metta Bhavana" height="20" scrolling="no" allow="autoplay; encrypted-media"
           src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1222146850&color=%23A26C58&inverse=false&auto_play=false&show_user=true"></iframe>
         <p class="credit"><a href="https://soundcloud.com/beth-faria-989357083" target="_blank" rel="noopener">Elizabeth Faria</a> &middot; <a href="https://soundcloud.com/beth-faria-989357083/metta-bhavana" target="_blank" rel="noopener">Metta-Bhavana</a></p>
       </div>
       <!-- CARD 2 -->
       <div class="audio-card">
-        <h3>Lendo o sutra conselhos para Rāhula — MN61</h3>
-        <p class="meta">Beth Faria &middot; 15 min</p>
+        <h3><span lang="en">Reading the sutta: Advice to Rāhula &mdash; MN 61</span><span lang="pt-BR">Lendo o sutra conselhos para Rāhula &mdash; MN 61</span></h3>
+        <p class="meta"><span lang="en">Beth Faria &middot; In Portuguese &middot; 15 min</span><span lang="pt-BR">Beth Faria &middot; 15 min</span></p>
         <iframe title="MN 61 - Conselhos para Rāhula" height="20" scrolling="no" allow="autoplay; encrypted-media"
           src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2290235444&color=%23A26C58&inverse=false&auto_play=false&show_user=true"></iframe>
         <p class="credit"><a href="https://soundcloud.com/beth-faria-989357083" target="_blank" rel="noopener">Elizabeth Faria</a> &middot; <a href="https://soundcloud.com/beth-faria-989357083/mn-61-conselhos-para-ra-hula" target="_blank" rel="noopener">MN 61 - Conselhos para Rāhula</a></p>
       </div>
     </div>
 
-    <p class="audio-note">More talks on <a href="https://soundcloud.com/beth-faria-989357083" target="_blank" rel="noopener">Beth Faria SoundCloud &#8599;</a> &mdash; updated regularly.</p>
+    <p class="audio-note"><span lang="en">More talks on</span><span lang="pt-BR">Mais palestras no</span> <a href="https://soundcloud.com/beth-faria-989357083" target="_blank" rel="noopener"><span lang="en">Beth Faria SoundCloud</span><span lang="pt-BR">SoundCloud da Beth Faria</span> &#8599;</a> &mdash; <span lang="en">updated regularly.</span><span lang="pt-BR">atualizado regularmente.</span></p>
   </div>
 </section>
 
- <!-- 3b. EVENTS -->
+<!-- 3b. EVENTS -->
 <!--
   HOW TO ADD AN EVENT: copy one whole <article class="event"> ... </article> block below and paste it
-  inside the events-list div, then edit:
+  inside the events-list div, then edit (English AND Portuguese):
     data-date = start date (YYYY-MM-DD)      data-end = last day, only for multi-day events (optional)
     the type, title, location, time text, and the Register link (opens in a new tab).
   An event hides itself 7 days after its last day. Events are sorted by date automatically.
@@ -219,66 +236,70 @@ footer li a:hover{color:var(--heading)}
 -->
 <section id="events" class="fade-in" aria-label="Events">
   <div class="wrap">
-    <div class="section-label">Events <span class="h-pt">Eventos</span></div>
-    <h2>Join Beth in person or online <span class="h-pt">Participe com a Beth, presencialmente ou online</span></h2>
- 
+    <div class="section-label"><span lang="en">Events</span><span lang="pt-BR">Eventos</span></div>
+    <h2><span lang="en">In-person or online retreats and courses</span><span lang="pt-BR">Retiros e cursos presenciais ou online</span></h2>
+
     <div class="events-grid" id="events-list">
- 
-      <!-- EVENT (sample: replace the details) -->
-      <article class="event" data-date="2027-02-02" data-end="2027-04-21">
-        <div class="event-type">Online</div>
-        <h3>Insight Dialogue: A Contemplative Journey through the Dhammapada</h3>
+
+      <!-- EVENT: edit both the English and Portuguese versions -->
+      <article class="event" data-date="2027-06-01" data-end="2027-06-30">
+        <div class="event-type"><span lang="en">Online retreat</span><span lang="pt-BR">Retiro online</span></div>
+        <h3><span lang="en">A week of metta</span><span lang="pt-BR">Uma semana de metta</span></h3>
         <dl class="event-meta">
-          <div><dt>Suitable timezone <dd>Asia Pacific and The Americas </dd></div>
-          <div><dt>Date &amp;Time <dd>(Asia Pacific) Wed 3 Feb 2027 &middot; 10am (AEDT) &middot; 7am (HKT) &middot;(The Americas) Tues 2 Feb 2027 &middot; 6pm (US Eastern time)</dd></div>
+          <div><dt><span lang="en">Location</span><span lang="pt-BR">Local</span></dt><dd><span lang="en">Online</span><span lang="pt-BR">Online</span></dd></div>
+          <div><dt><span lang="en">Time</span><span lang="pt-BR">Horário</span></dt><dd><span lang="en">June 2027</span><span lang="pt-BR">Junho 2027</span></dd></div>
         </dl>
-        <a class="btn" href="https://insightdialogue.org/programs/11623/a-contemplative-journey-through-the-dhammapada-with-the-asia-pacific-sangha/" target="_blank" rel="noopener">Register</a>
+        <a class="btn" href="https://example.com/register-1" target="_blank" rel="noopener"><span lang="en">Register</span><span lang="pt-BR">Inscreva-se</span></a>
       </article>
- 
-      <!-- EVENT (sample: replace the details) -->
-      <article class="event" data-date="2026-12-12">
-        <div class="event-type">In person <span class="h-pt">Presencial</span></div>
-        <h3>Insight Dialogue Day Retreat</h3>
+
+      <!-- EVENT: edit both the English and Portuguese versions -->
+      <article class="event" data-date="2027-01-01" data-end="2027-08-31">
+        <div class="event-type"><span lang="en">Online course</span><span lang="pt-BR">Curso online</span></div>
+        <h3><span lang="en">The Middle Way</span><span lang="pt-BR">O caminho do meio</span></h3>
         <dl class="event-meta">
-          <div><dt>Location <span class="h-pt">Local</span></dt><dd>São Paulo, Brazil</dd></div>
-          <div><dt>Time <span class="h-pt">Horário</span></dt><dd>Sat 12 Dec 2026 &middot; 9:00&ndash;17:00</dd></div>
+          <div><dt><span lang="en">Location</span><span lang="pt-BR">Local</span></dt><dd><span lang="en">Online</span><span lang="pt-BR">Online</span></dd></div>
+          <div><dt><span lang="en">Time</span><span lang="pt-BR">Horário</span></dt><dd><span lang="en">January to August<br>Third Sunday of the month</span><span lang="pt-BR">De janeiro a agosto<br>Terceiro domingo do mês</span></dd></div>
         </dl>
-        <a class="btn" href="https://example.com/register-2" target="_blank" rel="noopener">Register <span class="h-pt">Inscreva-se</span></a>
+        <a class="btn" href="https://example.com/register-2" target="_blank" rel="noopener"><span lang="en">Register</span><span lang="pt-BR">Inscreva-se</span></a>
       </article>
- 
-      <!-- EVENT (sample: replace the details) -->
-      <article class="event" data-date="2027-02-12" data-end="2027-02-14">
-        <div class="event-type">In person <span class="h-pt">Presencial</span></div>
-        <h3>Silent Meditation Retreat</h3>
+
+      <!-- EVENT: edit both the English and Portuguese versions -->
+      <article class="event" data-date="2027-07-01" data-end="2027-07-31">
+        <div class="event-type"><span lang="en">Online retreat</span><span lang="pt-BR">Retiro online</span></div>
+        <h3><span lang="en">A week of vipassana</span><span lang="pt-BR">Uma semana de vipassana</span></h3>
         <dl class="event-meta">
-          <div><dt>Location <span class="h-pt">Local</span></dt><dd>Rio de Janeiro, Brazil</dd></div>
-          <div><dt>Time <span class="h-pt">Horário</span></dt><dd>Fri 12 &ndash; Sun 14 Feb 2027</dd></div>
+          <div><dt><span lang="en">Location</span><span lang="pt-BR">Local</span></dt><dd><span lang="en">Online</span><span lang="pt-BR">Online</span></dd></div>
+          <div><dt><span lang="en">Time</span><span lang="pt-BR">Horário</span></dt><dd><span lang="en">July 2027</span><span lang="pt-BR">Julho 2027</span></dd></div>
         </dl>
-        <a class="btn" href="https://example.com/register-3" target="_blank" rel="noopener">Register <span class="h-pt">Inscreva-se</span></a>
+        <a class="btn" href="https://example.com/register-3" target="_blank" rel="noopener"><span lang="en">Register</span><span lang="pt-BR">Inscreva-se</span></a>
       </article>
- 
     </div>
- 
-    <p class="events-empty" id="events-empty" hidden>No upcoming events at the moment &mdash; <a href="#contact">subscribe below</a> to hear about the next ones. <span lang="pt-BR">Nenhum evento no momento &mdash; inscreva-se abaixo para saber dos próximos.</span></p>
+
+    <p class="events-empty" id="events-empty" hidden><span lang="en">No upcoming events at the moment &mdash; <a href="#contact">subscribe below</a> to hear about the next ones.</span><span lang="pt-BR">Nenhum evento no momento &mdash; <a href="#contact">inscreva-se abaixo</a> para saber dos próximos.</span></p>
   </div>
 </section>
- 
+
 <!-- 4. SUPPORT / DONATION -->
 <section id="support" class="fade-in" aria-label="Support">
   <div class="wrap dana-grid">
 
     <div class="dana-left">
-      <div class="section-label">Dana &middot; generosity <span class="h-pt">Dana &middot; generosidade</span></div>
-      <h2>The dharma is offered freely <span class="h-pt">O dharma é oferecido gratuitamente</span></h2>
-      <p>Dana is the Pali word for giving. It refers both to the act of generosity and to the gift itself, offered freely and without expecting anything in return. In the Buddha’s teaching, dana is the first of the three bases of merit, alongside ethical conduct (sila) and meditation (bhavana).</p>
-      <p> Beth offers these teachings freely. If they have been of value to you, a donation is a way to give back and help sustain the teachings for others. There is no set amount — give what feels right, from a glad heart.</p>
+      <div class="section-label"><span lang="en">Dana &middot; generosity</span><span lang="pt-BR">Dana &middot; generosidade</span></div>
+      <h2><span lang="en">The dharma is offered freely</span><span lang="pt-BR">O dharma é oferecido gratuitamente</span></h2>
+
+      <p><span lang="en">Dana is the Pali word for giving. It refers both to the act of generosity and to the gift itself, offered freely and without expecting anything in return. In the Buddha&rsquo;s teaching, dana is the first of the three bases of merit, alongside ethical conduct (sila) and meditation (bhavana).</span><span lang="pt-BR">Dana é um termo em pali que significa &ldquo;dar&rdquo;. Refere-se tanto ao ato de generosidade quanto ao próprio objeto dado, oferecido livremente, sem expectativa de receber nada em troca. Nos ensinamentos do Buda, o dana é a primeira das três bases do mérito, ao lado da conduta ética (sila) e da meditação (bhavana).</span></p>
+      <p><span lang="en">Beth offers these teachings freely. If they have been of value to you, a donation is a way to give back and help sustain the teachings for others. There is no set amount &mdash; give what feels right, from a glad heart.</span><span lang="pt-BR">Beth oferece estes ensinamentos livremente. Se eles foram valiosos para você, uma doação é uma forma de retribuir e de ajudar a manter os ensinamentos disponíveis para outras pessoas. Não existe um valor fixo &mdash; contribua com o que lhe parecer adequado, a partir de um coração alegre.</span></p>
+
+      <!-- KO-FI: main payment link -->
+      <a href="https://ko-fi.com/elizabethfaria" target="_blank" rel="noopener" class="btn btn-pay">&#9825; &nbsp;<span lang="en">Offer dana on Ko-fi</span><span lang="pt-BR">Ofereça dana pelo Ko-fi</span></a>
+      <p class="dana-note"><span lang="en">Secure payment through Ko-fi &middot; Credit cards and PayPal accepted</span><span lang="pt-BR">Pagamento seguro pelo Ko-fi &middot; Aceita cartões de crédito e PayPal</span></p>
     </div>
 
     <div class="dana-right">
-     <!-- KO-FI: main payment link -->
-      <a href="https://ko-fi.com/elizabethfaria" target="_blank" rel="noopener" class="btn btn-pay">&#9825; &nbsp;Offer dana on Ko-fi</a>
-
-      <p class="dana-note">Secure payment through Ko-fi &middot; Credit cards and PayPal accepted</p>
+      <blockquote class="quote">
+        <p class="q-text"><span lang="en">&ldquo;If beings knew, as I know, the results of giving &amp; sharing&hellip;&rdquo;</span><span lang="pt-BR">&ldquo;Se os seres soubessem, como eu sei, os resultados de dar e compartilhar&hellip;&rdquo;</span></p>
+        <p class="q-src"><span lang="en">Itivuttaka 26 &middot; Dāna Sutta<br>Translated by Thanissaro Bhikkhu</span><span lang="pt-BR">Itivuttaka 26 &middot; Dāna Sutta<br>Tradução livre a partir da versão em inglês de Thanissaro Bhikkhu</span></p>
+      </blockquote>
     </div>
   </div>
 
@@ -296,287 +317,143 @@ footer li a:hover{color:var(--heading)}
   </script>
 </section>
 
-<!-- FOOTER -->
 <footer>
   <div class="wrap">
-    <h3>Subscribe <span class="h-pt">Inscreva-se</span></h3>
-    <p class="note">Sign up with your email to receive news and updates.</p>
-    <!-- Connect this form to your email service (Mailchimp, Kit, etc.) by setting action="" -->
-    <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Thank you'">
+    <h3><span lang="en">Subscribe</span><span lang="pt-BR">Inscreva-se</span></h3>
+    <p class="note"><span lang="en">Sign up with your email to receive news and updates.</span><span lang="pt-BR">Cadastre seu e-mail para receber novidades e atualizações.</span></p>
+    <!-- Saves to a Google Sheet: paste your Apps Script web app URL into SHEET_URL in the script at the bottom of this file -->
+    <form id="subscribe-form">
       <div class="fields">
-        <div><label for="fn">First name <span>*</span></label><input id="fn" name="first_name" type="text" required></div>
-        <div><label for="ln">Last name <span>*</span></label><input id="ln" name="last_name" type="text" required></div>
-        <div><label for="em">Email <span>*</span></label><input id="em" name="email" type="email" required></div>
+        <div><label for="fn"><span lang="en">First name</span><span lang="pt-BR">Nome</span> <span class="req">*</span></label><input id="fn" name="first_name" type="text" required></div>
+        <div><label for="ln"><span lang="en">Last name</span><span lang="pt-BR">Sobrenome</span> <span class="req">*</span></label><input id="ln" name="last_name" type="text" required></div>
+        <div><label for="em"><span lang="en">Email</span><span lang="pt-BR">E-mail</span> <span class="req">*</span></label><input id="em" name="email" type="email" required></div>
       </div>
       <div class="fields two">
         <div>
-          <label for="lang">Language <small>(optional)</small></label>
+          <label for="lang"><span lang="en">Language</span><span lang="pt-BR">Idioma</span> <small><span lang="en">(optional)</span><span lang="pt-BR">(opcional)</span></small></label>
           <select id="lang" name="language">
-            <option value="">Select language</option>
+            <option value="" data-en="Select language" data-pt="Selecione o idioma">Selecione o idioma</option>
             <option value="en">English</option>
             <option value="pt-BR">Português (Brasil)</option>
           </select>
         </div>
         <div>
-          <label for="country">Country <small>(optional)</small></label>
-          <!-- Click the field and start typing a country name to jump to it -->
-          <select id="country" name="country">
-            <option value="">Select country</option>
-            <option>Afghanistan</option>
-            <option>Albania</option>
-            <option>Algeria</option>
-            <option>Andorra</option>
-            <option>Angola</option>
-            <option>Antigua and Barbuda</option>
-            <option>Argentina</option>
-            <option>Armenia</option>
-            <option>Australia</option>
-            <option>Austria</option>
-            <option>Azerbaijan</option>
-            <option>Bahamas</option>
-            <option>Bahrain</option>
-            <option>Bangladesh</option>
-            <option>Barbados</option>
-            <option>Belarus</option>
-            <option>Belgium</option>
-            <option>Belize</option>
-            <option>Benin</option>
-            <option>Bhutan</option>
-            <option>Bolivia</option>
-            <option>Bosnia and Herzegovina</option>
-            <option>Botswana</option>
-            <option>Brazil</option>
-            <option>Brunei</option>
-            <option>Bulgaria</option>
-            <option>Burkina Faso</option>
-            <option>Burundi</option>
-            <option>Cabo Verde</option>
-            <option>Cambodia</option>
-            <option>Cameroon</option>
-            <option>Canada</option>
-            <option>Central African Republic</option>
-            <option>Chad</option>
-            <option>Chile</option>
-            <option>China</option>
-            <option>Colombia</option>
-            <option>Comoros</option>
-            <option>Congo (Democratic Republic)</option>
-            <option>Congo (Republic)</option>
-            <option>Costa Rica</option>
-            <option>Côte d&#39;Ivoire</option>
-            <option>Croatia</option>
-            <option>Cuba</option>
-            <option>Cyprus</option>
-            <option>Czechia</option>
-            <option>Denmark</option>
-            <option>Djibouti</option>
-            <option>Dominica</option>
-            <option>Dominican Republic</option>
-            <option>Ecuador</option>
-            <option>Egypt</option>
-            <option>El Salvador</option>
-            <option>Equatorial Guinea</option>
-            <option>Eritrea</option>
-            <option>Estonia</option>
-            <option>Eswatini</option>
-            <option>Ethiopia</option>
-            <option>Fiji</option>
-            <option>Finland</option>
-            <option>France</option>
-            <option>Gabon</option>
-            <option>Gambia</option>
-            <option>Georgia</option>
-            <option>Germany</option>
-            <option>Ghana</option>
-            <option>Greece</option>
-            <option>Grenada</option>
-            <option>Guatemala</option>
-            <option>Guinea</option>
-            <option>Guinea-Bissau</option>
-            <option>Guyana</option>
-            <option>Haiti</option>
-            <option>Honduras</option>
-            <option>Hong Kong</option>
-            <option>Hungary</option>
-            <option>Iceland</option>
-            <option>India</option>
-            <option>Indonesia</option>
-            <option>Iran</option>
-            <option>Iraq</option>
-            <option>Ireland</option>
-            <option>Israel</option>
-            <option>Italy</option>
-            <option>Jamaica</option>
-            <option>Japan</option>
-            <option>Jordan</option>
-            <option>Kazakhstan</option>
-            <option>Kenya</option>
-            <option>Kiribati</option>
-            <option>Kosovo</option>
-            <option>Kuwait</option>
-            <option>Kyrgyzstan</option>
-            <option>Laos</option>
-            <option>Latvia</option>
-            <option>Lebanon</option>
-            <option>Lesotho</option>
-            <option>Liberia</option>
-            <option>Libya</option>
-            <option>Liechtenstein</option>
-            <option>Lithuania</option>
-            <option>Luxembourg</option>
-            <option>Macau</option>
-            <option>Madagascar</option>
-            <option>Malawi</option>
-            <option>Malaysia</option>
-            <option>Maldives</option>
-            <option>Mali</option>
-            <option>Malta</option>
-            <option>Marshall Islands</option>
-            <option>Mauritania</option>
-            <option>Mauritius</option>
-            <option>Mexico</option>
-            <option>Micronesia</option>
-            <option>Moldova</option>
-            <option>Monaco</option>
-            <option>Mongolia</option>
-            <option>Montenegro</option>
-            <option>Morocco</option>
-            <option>Mozambique</option>
-            <option>Myanmar</option>
-            <option>Namibia</option>
-            <option>Nauru</option>
-            <option>Nepal</option>
-            <option>Netherlands</option>
-            <option>New Zealand</option>
-            <option>Nicaragua</option>
-            <option>Niger</option>
-            <option>Nigeria</option>
-            <option>North Korea</option>
-            <option>North Macedonia</option>
-            <option>Norway</option>
-            <option>Oman</option>
-            <option>Pakistan</option>
-            <option>Palau</option>
-            <option>Palestine</option>
-            <option>Panama</option>
-            <option>Papua New Guinea</option>
-            <option>Paraguay</option>
-            <option>Peru</option>
-            <option>Philippines</option>
-            <option>Poland</option>
-            <option>Portugal</option>
-            <option>Puerto Rico</option>
-            <option>Qatar</option>
-            <option>Romania</option>
-            <option>Russia</option>
-            <option>Rwanda</option>
-            <option>Saint Kitts and Nevis</option>
-            <option>Saint Lucia</option>
-            <option>Saint Vincent and the Grenadines</option>
-            <option>Samoa</option>
-            <option>San Marino</option>
-            <option>São Tomé and Príncipe</option>
-            <option>Saudi Arabia</option>
-            <option>Senegal</option>
-            <option>Serbia</option>
-            <option>Seychelles</option>
-            <option>Sierra Leone</option>
-            <option>Singapore</option>
-            <option>Slovakia</option>
-            <option>Slovenia</option>
-            <option>Solomon Islands</option>
-            <option>Somalia</option>
-            <option>South Africa</option>
-            <option>South Korea</option>
-            <option>South Sudan</option>
-            <option>Spain</option>
-            <option>Sri Lanka</option>
-            <option>Sudan</option>
-            <option>Suriname</option>
-            <option>Sweden</option>
-            <option>Switzerland</option>
-            <option>Syria</option>
-            <option>Taiwan</option>
-            <option>Tajikistan</option>
-            <option>Tanzania</option>
-            <option>Thailand</option>
-            <option>Timor-Leste</option>
-            <option>Togo</option>
-            <option>Tonga</option>
-            <option>Trinidad and Tobago</option>
-            <option>Tunisia</option>
-            <option>Türkiye</option>
-            <option>Turkmenistan</option>
-            <option>Tuvalu</option>
-            <option>Uganda</option>
-            <option>Ukraine</option>
-            <option>United Arab Emirates</option>
-            <option>United Kingdom</option>
-            <option>United States</option>
-            <option>Uruguay</option>
-            <option>Uzbekistan</option>
-            <option>Vanuatu</option>
-            <option>Vatican City</option>
-            <option>Venezuela</option>
-            <option>Vietnam</option>
-            <option>Yemen</option>
-            <option>Zambia</option>
-            <option>Zimbabwe</option>
-          </select>
+          <label for="country"><span lang="en">Country</span><span lang="pt-BR">País</span> <small><span lang="en">(optional)</span><span lang="pt-BR">(opcional)</span></small></label>
+          <!-- List is built by the script (names appear in the active language). Click and type to jump to a country. -->
+          <select id="country" name="country"><option value="">Selecione o país</option></select>
         </div>
       </div>
-      <button class="btn" type="submit">Subscribe</button>
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit"><span lang="en">Subscribe</span><span lang="pt-BR">Inscrever-se</span></button>
+      <p class="form-ok" id="sub-ok" hidden><span lang="en">You are subscribed &mdash; thank you!</span><span lang="pt-BR">Inscrição recebida &mdash; gratidão!</span></p>
+      <p class="form-err" id="sub-err" hidden><span lang="en">Something went wrong. Please try again.</span><span lang="pt-BR">Algo deu errado. Tente novamente.</span></p>
     </form>
 
-<!-- CONNECT: message form -->
+    <!-- CONNECT: message form -->
     <div class="connect" id="contact">
-      <h3>Connect <span class="h-pt">Conecte-se</span></h3>
-        <p class="note">Have a question? Want to connect with Beth? Send her a message. <span lang="pt-BR">Tem alguma dúvida? Quer se conectar com a Beth? Envie uma mensagem para ela.</span></p>
+      <h3><span lang="en">Connect</span><span lang="pt-BR">Conecte-se</span></h3>
+      <p class="note"><span lang="en">Have a question? Want to connect with Beth? Send her a message.</span><span lang="pt-BR">Tem alguma dúvida? Quer se conectar com a Beth? Envie uma mensagem para ela.</span></p>
       <!-- To send for real: create a free form at formspree.io, then replace YOUR_FORM_ID below with your form ID.
            Until then, the button opens the visitor's email app with the message pre-filled. -->
       <form id="connect-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
         <div class="fields two">
-          <div><label for="c-email">Your email <span>*</span></label><input id="c-email" name="email" type="email" required></div>
-          <div><label for="c-title">Title <span>*</span></label><input id="c-title" name="subject" type="text" required></div>
+          <div><label for="c-email"><span lang="en">Your email</span><span lang="pt-BR">Seu e-mail</span> <span class="req">*</span></label><input id="c-email" name="email" type="email" required></div>
+          <div><label for="c-title"><span lang="en">Title</span><span lang="pt-BR">Assunto</span> <span class="req">*</span></label><input id="c-title" name="subject" type="text" required></div>
         </div>
         <div style="margin-bottom:1.5rem">
-          <label for="c-msg">Message <span>*</span></label>
+          <label for="c-msg"><span lang="en">Message</span><span lang="pt-BR">Mensagem</span> <span class="req">*</span></label>
           <textarea id="c-msg" name="message" required></textarea>
         </div>
-        <button class="btn" type="submit">Send</button>
+        <button class="btn" type="submit"><span lang="en">Send</span><span lang="pt-BR">Enviar</span></button>
       </form>
     </div>
 
-   
     <div class="cols">
       <div>
-        <h4>Find her <span class="h-pt">Encontre-a</span></h4>
+        <h4><span lang="en">Find her</span><span lang="pt-BR">Encontre-a</span></h4>
         <ul>
-          <li>Social Media | Youtube  </li>
+          <li><span lang="en">Sydney, Australia</span><span lang="pt-BR">Sydney, Austrália</span></li>
+          <li><a href="https://instagram.com/bethfaria" target="_blank" rel="noopener">Instagram</a></li>
           <li><a href="https://soundcloud.com/beth-faria-989357083" target="_blank" rel="noopener">SoundCloud</a></li>
         </ul>
       </div>
       <div>
-        <h4>Navigate <span class="h-pt">Navegar</span></h4>
+        <h4><span lang="en">Navigate</span><span lang="pt-BR">Navegar</span></h4>
         <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#audio">Teachings</a></li>
-         <li><a href="#events">Events</a></li>
-          <li><a href="#support">Donate</a></li>
+          <li><a href="#home"><span lang="en">Home</span><span lang="pt-BR">Início</span></a></li>
+          <li><a href="#about"><span lang="en">About</span><span lang="pt-BR">Sobre</span></a></li>
+          <li><a href="#audio"><span lang="en">Teachings</span><span lang="pt-BR">Ensinamentos</span></a></li>
+          <li><a href="#events"><span lang="en">Events</span><span lang="pt-BR">Eventos</span></a></li>
+          <li><a href="#support"><span lang="en">Donate</span><span lang="pt-BR">Doação</span></a></li>
         </ul>
       </div>
     </div>
-    <p class="copy">&copy; 2026 Beth Faria. All rights reserved.</p>
+    <p class="copy"><span lang="en">&copy; 2026 Beth Faria. All rights reserved.</span><span lang="pt-BR">&copy; 2026 Beth Faria. Todos os direitos reservados.</span></p>
   </div>
 </footer>
 
 <script>
-  /* Donation amount toggle */
-  function selectAmt(btn){
-    document.querySelectorAll('.dana-amt').forEach(function(b){b.classList.remove('active')});
-    btn.classList.add('active');
+  /* ---------- LANGUAGE SWITCH ---------- */
+  var TITLE={en:'Beth Faria \u2014 Dharma Teacher | Vipassana & Theravada','pt-BR':'Beth Faria \u2014 Professora de Dharma | Vipassana e Theravada'};
+  var DESC={en:'Beth Faria teaches meditation and dharma in the Theravada tradition. Retreats in Sydney and online sessions for Brazil. In Portuguese and English.','pt-BR':'Beth Faria ensina meditação e dharma na tradição Theravada. Retiros em Sydney e sessões online para o Brasil. Em português e inglês.'};
+  var CC='AD AE AF AG AI AL AM AO AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GT GU GW GY HK HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW'.split(' ');
+
+  /* Country list in the active language (value saved = English name) */
+  function buildCountries(l){
+    var sel=document.getElementById('country'); if(!sel) return;
+    var cur=sel.value, first=document.createElement('option');
+    first.value=''; first.textContent=(l==='en'?'Select country':'Selecione o país');
+    sel.innerHTML=''; sel.appendChild(first);
+    if(!window.Intl||!Intl.DisplayNames) return;
+    var dn=new Intl.DisplayNames([l],{type:'region'}), en=new Intl.DisplayNames(['en'],{type:'region'});
+    CC.map(function(c){return {v:en.of(c),t:dn.of(c)};})
+      .sort(function(a,b){return a.t.localeCompare(b.t,l);})
+      .forEach(function(c){var o=document.createElement('option');o.value=c.v;o.textContent=c.t;sel.appendChild(o);});
+    sel.value=cur;
   }
+
+  function setLang(l){
+    l=(l==='en')?'en':'pt-BR';
+    document.documentElement.lang=l;
+    document.title=TITLE[l];
+    var md=document.querySelector('meta[name="description"]'); if(md) md.setAttribute('content',DESC[l]);
+    document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=el.getAttribute(l==='en'?'data-en':'data-pt');});
+    document.querySelectorAll('.lang-switch button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lang')===l?'true':'false');});
+    buildCountries(l);
+    try{localStorage.setItem('lang',l);}catch(e){}
+  }
+  document.querySelectorAll('.lang-switch button').forEach(function(b){
+    b.addEventListener('click',function(){setLang(b.getAttribute('data-lang'));});
+  });
+  var savedLang=null; try{savedLang=localStorage.getItem('lang');}catch(e){}
+  setLang(savedLang==='en'?'en':'pt-BR');   /* default: Brazilian Portuguese */
+
+  /* ---------- SUBSCRIBE -> GOOGLE SHEET ---------- */
+  var SHEET_URL='';   /* paste your Google Apps Script web app URL here (between the quotes) */
+  var sf=document.getElementById('subscribe-form');
+  if(sf){sf.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(sf.elements['website'].value) return;            /* spam trap */
+    var ok=document.getElementById('sub-ok'), err=document.getElementById('sub-err');
+    ok.hidden=true; err.hidden=true;
+    function done(){ok.hidden=false; sf.reset();}
+    if(!SHEET_URL){console.warn('SHEET_URL is empty: nothing was saved.'); done(); return;}
+    var data=new URLSearchParams(new FormData(sf));
+    data.append('page_language',document.documentElement.lang);
+    fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:data}).then(done).catch(function(){err.hidden=false;});
+  });}
+
+  /* ---------- CONNECT FORM: opens email app until a Formspree ID is added ---------- */
+  var cf=document.getElementById('connect-form');
+  if(cf){cf.addEventListener('submit',function(e){
+    if((cf.getAttribute('action')||'').indexOf('YOUR_FORM_ID')>-1){
+      e.preventDefault();
+      var f=cf.elements;
+      location.href='mailto:hello@bethfaria.com?subject='+encodeURIComponent(f['subject'].value)+
+        '&body='+encodeURIComponent(f['message'].value+'\n\n\u2014 '+f['email'].value);
+    }
+  });}
+
   /* Scroll fade-in */
   var els=document.querySelectorAll('.fade-in');
   if('IntersectionObserver' in window){
@@ -585,17 +462,8 @@ footer li a:hover{color:var(--heading)}
     },{threshold:0.1});
     els.forEach(function(el){io.observe(el)});
   } else { els.forEach(function(el){el.classList.add('visible')}); }
-  /* Connect form: opens email app until a Formspree ID is added */
-  var cf=document.getElementById('connect-form');
-  if(cf){cf.addEventListener('submit',function(e){
-    if((cf.getAttribute('action')||'').indexOf('YOUR_FORM_ID')>-1){
-      e.preventDefault();
-      var f=cf.elements;
-      location.href='mailto:hello@bethfaria.com?subject='+encodeURIComponent(f['subject'].value)+
-        '&body='+encodeURIComponent(f['message'].value+'\n\n— '+f['email'].value);
-    }
-  });}
- /* Events: sort by date, hide 7 days after the last day */
+
+  /* Events: sort by date, hide 7 days after the last day */
   (function(){
     var list=document.getElementById('events-list'); if(!list) return;
     var evs=[].slice.call(list.querySelectorAll('.event')), shown=0, now=new Date();
